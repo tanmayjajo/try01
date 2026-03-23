@@ -1,0 +1,19 @@
+{
+  "123456789": {
+    "telegram_id": 123456789,
+    "sheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgVE2upms",
+    "timezone": "Asia/Kolkata",
+    "currency": "INR",
+    "budgets": {
+      "Food": 5000,
+      "Transport": 2000,
+      "Entertainment": 3000,
+      "Shopping": 4000,
+      "Health": 2000,
+      "Utilities": 1500,
+      "Rent": 15000,
+      "Other": 2000
+    },
+    "_last_row": -1
+  }
+}
